@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Vibes&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Cairo', sans-serif;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+body{
+    background: linear-gradient(to right , #01022d , black);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 90%;
+    height: 550px;
+    background-color: white;
+    background-image: linear-gradient(to right , #01022dbe 30%, rgba(0, 0, 0, 0.671)) ,
+    url(avatar.webp);
+    background-size: cover;
+    border-radius: 30px;
+}
+.container:hover{
+    background-image: linear-gradient(to right , #01022dbe 30%,transparent) ,
+    url(avatar.webp);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+}
+.logo{
+    font-size: 30px;
+    text-transform: uppercase;
+}
+ul{
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul a{
+    border-bottom: 1px solid transparent;
+    font-weight: 700;
+}
+ul a:hover{
+    border-bottom: 1px solid white;
+}
+.content{
+    color: white;
+    width: 50%;
+    margin-top: 50px;
+    padding: 30px;
+}
+.content h2{
+    font-size: 60px;
+    text-transform: uppercase;
+}
+.content p{
+    letter-spacing: 2px;
+    width:400px ;
+}
+.content button{
+    font-size: 20px;
+    padding:6px 10px;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid transparent;
+}
+.content button:hover{
+    border-color: white;
+    background-color: transparent;
+    color: white;
+    transition: 1s;
+}
